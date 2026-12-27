@@ -1,0 +1,38 @@
+{
+  "name": {
+    "message": "RTL for Clockify – מימין לשמאל"
+  },
+  "description": {
+    "message": "שדות טקסט מימין לשמאל ב-Clockify, עם אפשרות לתאריכים פרסיים. לעברית, ערבית ופרסית. לא רשמי."
+  },
+  "legend": {
+    "message": "כיוון שדות הטקסט"
+  },
+  "always": {
+    "message": "תמיד מימין לשמאל"
+  },
+  "alwaysHint": {
+    "message": "כל שדות הטקסט"
+  },
+  "auto": {
+    "message": "אוטומטי"
+  },
+  "autoHint": {
+    "message": "לפי הטקסט בכל שדה"
+  },
+  "off": {
+    "message": "כבוי"
+  },
+  "offHint": {
+    "message": "ברירת המחדל של Clockify"
+  },
+  "unofficial": {
+    "message": "תוסף לא רשמי, ללא קשר ל-Clockify."
+  },
+  "jalali": {
+    "message": "הצגת תאריכים פרסיים"
+  },
+  "jalaliHint": {
+    "message": "העבירו את העכבר מעל תאריך כדי לראות את הלועזי"
+  }
+}

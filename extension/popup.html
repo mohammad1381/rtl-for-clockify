@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>RTL for Clockify</title>
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="popup.css">
+    <script src="settings.js" defer></script>
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <fieldset>
+      <legend data-msg="legend"></legend>
+      <label><input type="radio" name="mode" value="always"><span><b data-msg="always"></b><small data-msg="alwaysHint"></small></span></label>
+      <label><input type="radio" name="mode" value="auto"><span><b data-msg="auto"></b><small data-msg="autoHint"></small></span></label>
+      <label><input type="radio" name="mode" value="off"><span><b data-msg="off"></b><small data-msg="offHint"></small></span></label>
+    </fieldset>
+    <hr>
+    <label><input type="checkbox" name="jalali"><span><b data-msg="jalali"></b><small data-msg="jalaliHint"></small></span></label>
+    <footer>
+      <select aria-label="Language">
+        <option value="fa" lang="fa">فارسی</option>
+        <option value="ar" lang="ar">العربية</option>
+        <option value="he" lang="he">עברית</option>
+        <option value="en" lang="en">English</option>
+      </select>
+      <p data-msg="unofficial"></p>
+      <p dir="ltr">Powered by <a href="https://t.me/me_mohammad_me" target="_blank" rel="noopener">Mohammad Aghayari</a></p>
+    </footer>
+  </body>
+</html>

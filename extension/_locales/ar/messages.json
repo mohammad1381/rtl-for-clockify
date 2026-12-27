@@ -1,0 +1,38 @@
+{
+  "name": {
+    "message": "RTL for Clockify – من اليمين لليسار"
+  },
+  "description": {
+    "message": "حقول نص من اليمين إلى اليسار في Clockify مع عرض اختياري للتاريخ الشمسي الفارسي. للعربية والفارسية والعبرية. غير رسمي."
+  },
+  "legend": {
+    "message": "اتجاه حقول النص"
+  },
+  "always": {
+    "message": "دائمًا من اليمين إلى اليسار"
+  },
+  "alwaysHint": {
+    "message": "كل حقول النص"
+  },
+  "auto": {
+    "message": "تلقائي"
+  },
+  "autoHint": {
+    "message": "حسب النص في كل حقل"
+  },
+  "off": {
+    "message": "إيقاف"
+  },
+  "offHint": {
+    "message": "الوضع الافتراضي في Clockify"
+  },
+  "unofficial": {
+    "message": "إضافة غير رسمية ولا تتبع Clockify."
+  },
+  "jalali": {
+    "message": "عرض التاريخ الشمسي (الفارسي)"
+  },
+  "jalaliHint": {
+    "message": "مرّر المؤشر فوق التاريخ لرؤية الميلادي"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": {
+    "message": "RTL for Clockify"
+  },
+  "description": {
+    "message": "Right-to-left text fields and optional Jalali (Persian) dates in Clockify, for Persian, Arabic and Hebrew users. Unofficial."
+  },
+  "legend": {
+    "message": "Text field direction"
+  },
+  "always": {
+    "message": "Always right-to-left"
+  },
+  "alwaysHint": {
+    "message": "Every text field"
+  },
+  "auto": {
+    "message": "Automatic"
+  },
+  "autoHint": {
+    "message": "Follows the text in each field"
+  },
+  "off": {
+    "message": "Off"
+  },
+  "offHint": {
+    "message": "Clockify's default"
+  },
+  "unofficial": {
+    "message": "Unofficial. Not affiliated with Clockify."
+  },
+  "jalali": {
+    "message": "Show Jalali dates"
+  },
+  "jalaliHint": {
+    "message": "Hover a date to see the Gregorian one"
+  }
+}

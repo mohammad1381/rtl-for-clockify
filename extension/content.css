@@ -1,0 +1,51 @@
+/* Text fields, except the ones holding times, dates, numbers, codes or URLs.
+   The names below come from Clockify's own templates. */
+html:is([data-rtl-for-clockify="always"], [data-rtl-for-clockify="auto"])
+  :is(
+    input:not([type]),
+    input[type="text"],
+    input[type="search"],
+    textarea,
+    [contenteditable=""],
+    [contenteditable="true"],
+    [data-cy="time-entry-description"]
+  ):not(
+    /* time and duration */
+    input-duration input,
+    input-hours input,
+    input-time-ampm input,
+    app-time-duration input,
+    .cl-input-time-picker,
+    .cl-input-time-picker-sum,
+    .cl-timesheet-input,
+    .cl-hours-input,
+    /* dates */
+    single-date-picker2 input,
+    .cl-input-date-picker,
+    .cl-datepickerrange,
+    [daterangepicker],
+    #dueDate,
+    #issueDate,
+    /* numbers and money */
+    [inputnumber],
+    [inputnumberreactive],
+    [numericinput],
+    [limitbalancedigit],
+    .cl-decimal-input,
+    .cl-input-5-digits,
+    [name="hourlyRate"],
+    [name="projectHourlyRate"],
+    /* codes and URLs */
+    [autocomplete="one-time-code"],
+    [name="baseUrl"],
+    app-text-copy input
+  ) {
+  direction: rtl !important;
+  text-align: right !important;
+
+  /* Follow the first strong letter in the field instead. */
+  html[data-rtl-for-clockify="auto"] & {
+    unicode-bidi: plaintext !important;
+    text-align: start !important;
+  }
+}

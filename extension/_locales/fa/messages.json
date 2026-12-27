@@ -1,0 +1,38 @@
+{
+  "name": {
+    "message": "RTL for Clockify – راست‌چین کلاکیفای"
+  },
+  "description": {
+    "message": "فیلدهای متنی Clockify را راست‌چین می‌کند و تاریخ‌ها را شمسی نشان می‌دهد. برای فارسی، عربی و عبری. غیررسمی."
+  },
+  "legend": {
+    "message": "جهت فیلدهای متنی"
+  },
+  "always": {
+    "message": "همیشه راست‌چین"
+  },
+  "alwaysHint": {
+    "message": "همه فیلدهای متنی"
+  },
+  "auto": {
+    "message": "خودکار"
+  },
+  "autoHint": {
+    "message": "بر اساس متن هر فیلد"
+  },
+  "off": {
+    "message": "خاموش"
+  },
+  "offHint": {
+    "message": "حالت پیش‌فرض Clockify"
+  },
+  "unofficial": {
+    "message": "غیررسمی و بدون وابستگی به Clockify."
+  },
+  "jalali": {
+    "message": "نمایش تاریخ شمسی"
+  },
+  "jalaliHint": {
+    "message": "برای دیدن تاریخ میلادی، ماوس را روی تاریخ نگه دارید"
+  }
+}
